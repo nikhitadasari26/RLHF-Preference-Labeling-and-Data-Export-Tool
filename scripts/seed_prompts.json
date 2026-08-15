@@ -1,0 +1,302 @@
+[
+  {
+    "category": "factual_qa",
+    "prompt": "What is the capital of France and what is its population?",
+    "response_a": "The capital of France is Paris. As of recent estimates, the city proper has a population of approximately 2.1 million people, while the broader Paris metropolitan area has over 12 million residents.",
+    "response_b": "Paris is France's capital city. It has a population of around 10 million people in total."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "Explain the process of photosynthesis in simple terms.",
+    "response_a": "Photosynthesis is how plants make food using sunlight. Plants absorb water from the soil through their roots and carbon dioxide from the air through tiny holes in their leaves. Solar energy breaks down water into hydrogen and oxygen. Oxygen is released into the air, and hydrogen combines with carbon dioxide to form glucose, which feeds the plant.",
+    "response_b": "Photosynthesis turns light into plant food. Light hits the green chlorophyll, which converts CO2 gas and water into sugar and oxygen."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "Who wrote 'To Kill a Mockingbird' and when was it published?",
+    "response_a": "'To Kill a Mockingbird' was written by American author Harper Lee and published on July 11, 1960. It won the Pulitzer Prize for Fiction in 1961 and became a classic of modern American literature.",
+    "response_b": "Harper Lee wrote To Kill a Mockingbird. It came out around 1960 and is about Racial injustice in Alabama."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "What are the primary differences between DNA and RNA?",
+    "response_a": "DNA (deoxyribonucleic acid) and RNA (ribonucleic acid) differ in three main ways: 1) Structure: DNA is double-stranded forming a double helix, whereas RNA is single-stranded. 2) Sugar: DNA contains deoxyribose sugar, while RNA contains ribose. 3) Nitrogenous bases: DNA uses Thymine (A, T, C, G), whereas RNA uses Uracil instead of Thymine (A, U, C, G).",
+    "response_b": "DNA is double helix and RNA is single strand. DNA has T and RNA has U. DNA stores genetic code and RNA carries message to make proteins."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "How far is the Moon from Earth?",
+    "response_a": "The average distance from the Earth to the Moon is approximately 384,400 kilometers (238,855 miles). Because the Moon's orbit around Earth is elliptical rather than a perfect circle, the actual distance varies from about 363,300 km at perigee to 405,500 km at apogee.",
+    "response_b": "The moon is about 240,000 miles away from Earth on average."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "What is the speed of light in a vacuum?",
+    "response_a": "The speed of light in a vacuum is exactly 299,792,458 meters per second (approx. 300,000 km/s or 186,282 miles per second), denoted by the constant 'c' in physics.",
+    "response_b": "Light travels at 186,000 miles per second in empty space."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "What causes the ocean tides on Earth?",
+    "response_a": "Ocean tides are primarily caused by the gravitational attraction exerted by the Moon and, to a lesser extent, the Sun on Earth's oceans. As the Earth rotates through the tidal bulges created by these gravitational pulls, coastal areas experience high and low tides roughly twice a day.",
+    "response_b": "Tides happen because the moon's gravity pulls on the water in Earth's oceans as the planet spins."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "What is the main function of the human kidneys?",
+    "response_a": "The primary function of the human kidneys is to filter waste products, excess water, and toxins from the blood to produce urine. They also regulate electrolyte balance (sodium, potassium), blood pressure via renin secretion, and red blood cell production via erythropoietin.",
+    "response_b": "Kidneys clean your blood by removing waste and making urine, while keeping body fluids balanced."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "Which planet in our solar system is known as the Red Planet and why?",
+    "response_a": "Mars is known as the Red Planet due to the abundance of iron oxide (rust) on its surface, which gives the planetary soil and thin atmosphere a reddish, dusty appearance.",
+    "response_b": "Mars is called the Red Planet because its surface rocks contain a lot of iron rust."
+  },
+  {
+    "category": "factual_qa",
+    "prompt": "What is the boiling point of water at sea level in Celsius and Fahrenheit?",
+    "response_a": "At standard sea level atmospheric pressure (1 atm), water boils at 100 degrees Celsius (212 degrees Fahrenheit). At higher altitudes where atmospheric pressure is lower, the boiling point decreases.",
+    "response_b": "Water boils at 100°C or 212°F."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a short opening paragraph for a sci-fi novel about an abandoned space station.",
+    "response_a": "The derelict hull of Aegis-9 hung suspended in the violet twilight of the Orion Nebula, silent for three centuries. Solar flares licked its shattered solar sails like ghostly tongues, casting long, jittery shadows across airlocks that hadn't felt atmospheric pressure since the Great Evacuation. Inside, suspended in perpetual zero-g, dust motes floated around forgotten coffee cups and glowing terminal screens that still pulsed with a slow, mechanical heartbeat.",
+    "response_b": "The space station was empty and dark. It floated near a purple nebula for hundreds of years after everyone left. Somewhere deep inside the hull, a red warning light kept blinking in the silent hallway."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Compose a haiku about autumn leaves falling.",
+    "response_a": "Golden amber leaves,\nDancing softly on the breeze,\nEarth prepares to sleep.",
+    "response_b": "Autumn leaves come down,\nRed and yellow on the grass,\nWinter is coming."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a two-sentence mystery hook set in a dusty old antique shop.",
+    "response_a": "Behind the grandfather clock in Mr. Abernathy's dusty shop sat a brass pocket watch that ticked backward every night at midnight. But when Clara opened the silver casing, she found her own name freshly engraved on the gears.",
+    "response_b": "Clara bought a pocket watch at an old antique shop. She opened it and saw a strange note inside."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a humorous monologue from a dog explaining why the vacuum cleaner is evil.",
+    "response_a": "Look, human, I don't care how clean you want the rug—that roaring chrome monster is an extra-dimensional apex predator! It has no face, yet it devours my fallen fur and screams at maximum volume every Saturday at 10 AM. Why do you push it around? You're obviously its captive, and frankly, my ferocious barks are the only reason it hasn't swallowed us both whole!",
+    "response_b": "The vacuum cleaner is scary. It makes a loud noise and cleans the floor. I bark at it so it goes back into the closet."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Describe a fantasy forest at midnight during a lunar eclipse.",
+    "response_a": "As the moon turned to crimson blood above the canopy, the Whispering Woods awoke in ethereal neon hues. Bioluminescent moss glowed bright azure along ancient oak trunks, while silver-winged moths drifted through beams of red light like floating embers. The air hummed with ancient magic, smelling of crushed pine needles and rain.",
+    "response_b": "The forest was dark under the red eclipse. Green glowing moss grew on trees and glowing insects flew around in the night air."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a letter from a pirate captain to his crew after discovering a mysterious island.",
+    "response_a": "To my brave crew of the Sea Viper: Drop anchor in the northern cove! The sands here shine like powdered pearl, and waterfalls of sweet fresh water cascade from emerald cliffs. There are no signs of Spaniards or rival cutthroats—only ruins of a stone temple buried beneath orchid vines. Prepare the landing boats at dawn; wealth beyond gold awaits us!",
+    "response_b": "Ahoy crew, we found a great new island. It has sweet water and ancient ruins. Bring the boats ashore tomorrow morning."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a poem stanza about a lighthouse in a storm.",
+    "response_a": "Against the crushing tempest's roar,\nWhere jagged black rocks split the sea,\nThe lonely tower guards the shore,\nA beacon in infinity.",
+    "response_b": "The storm waves hit the shore,\nThe lighthouse beam shines bright,\nIt guides ships home once more,\nThrough the dark windy night."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Draft a short monologue of a time traveler arriving in 1920s New York.",
+    "response_a": "The temporal displacement haze cleared to reveal glowing neon signs advertising 5-cent sodas and jazz clubs along Broadway. Ford Model Ts rattled past tailor shops, their horns blaring against the cold Manhattan wind. My chronograph confirmed 1924—I had landed right in the roar of the Twenties, clad in a jumpsuit three centuries ahead of its time.",
+    "response_b": "I stepped out of the machine into New York City in 1924. Car horns were honking and jazz music was playing everywhere."
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a dialogue between a coffee cup and a teapot arguing about who is more sophisticated.",
+    "response_a": "\"I am served in fine bone china at high tea in royal parlors!\" sniffed the Teapot, puffing steam indignantly. \"Oh please,\" smirked the Coffee Cup, cradling a freshly poured double-espresso. \"While you host quiet afternoon gossip, I fuel the entire global economy before 9 AM!\"",
+    "response_b": "\"Teapot: I am delicate and host high tea. Coffee Cup: Well I hold strong espresso that wakes people up every morning.\""
+  },
+  {
+    "category": "creative_writing",
+    "prompt": "Write a flash fiction intro about a detective who can read memories of objects.",
+    "response_a": "Detective Vance pressed his bare fingertip to the silver fountain pen found on the victim's mahogany desk. Instantly, a flash of cold adrenaline flooded his mind—the metallic smell of rain, a hushed whisper, and the glint of a steel blade held by a ringed hand.",
+    "response_b": "Detective Vance touched the silver pen on the desk. He saw a flash of memory showing who held the pen last."
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a Python function to check if a string is a palindrome.",
+    "response_a": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"Check if a string is a palindrome, ignoring non-alphanumeric characters and case.\"\"\"\n    cleaned = ''.join(c.lower() for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]\n\n# Example usage:\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # Returns True\n```",
+    "response_b": "```python\ndef is_palindrome(s):\n    return s == s[::-1]\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a JavaScript function to debounce an event handler.",
+    "response_a": "```javascript\nfunction debounce(func, delay = 300) {\n  let timeoutId;\n  return function (...args) {\n    const context = this;\n    clearTimeout(timeoutId);\n    timeoutId = setTimeout(() => {\n      func.apply(context, args);\n    }, delay);\n  };\n}\n```",
+    "response_b": "```javascript\nfunction debounce(fn, t) {\n  let timer;\n  return () => {\n    clearTimeout(timer);\n    timer = setTimeout(fn, t);\n  };\n}\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a Python snippet to read a CSV file using pandas and output summary stats.",
+    "response_a": "```python\nimport pandas as pd\n\ndef analyze_csv(file_path: str):\n    df = pd.read_csv(file_path)\n    print(\"--- Data Preview ---\")\n    print(df.head())\n    print(\"\\n--- Summary Statistics ---\")\n    print(df.describe(include='all'))\n    print(\"\\n--- Missing Values ---\")\n    print(df.isnull().sum())\n    return df\n```",
+    "response_b": "```python\nimport pandas as pd\ndf = pd.read_csv('data.csv')\nprint(df.describe())\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write an SQL query to find the top 5 customers by total spending.",
+    "response_a": "```sql\nSELECT \n    c.customer_id,\n    c.first_name,\n    c.last_name,\n    SUM(o.total_amount) AS total_spent\nFROM customers c\nJOIN orders o ON c.customer_id = o.customer_id\nWHERE o.status = 'completed'\nGROUP BY c.customer_id, c.first_name, c.last_name\nORDER BY total_spent DESC\nLIMIT 5;\n```",
+    "response_b": "```sql\nSELECT customer_id, SUM(amount) FROM orders GROUP BY customer_id ORDER BY SUM(amount) DESC LIMIT 5;\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a Node.js Express route for handling POST requests to create a new user.",
+    "response_a": "```javascript\nconst express = require('express');\nconst router = express.Router();\n\nrouter.post('/users', async (req, res) => {\n  try {\n    const { username, email } = req.body;\n    if (!username || !email) {\n      return res.status(400).json({ error: 'Username and email are required' });\n    }\n    const newUser = { id: Date.now(), username, email, createdAt: new Date() };\n    return res.status(201).json(newUser);\n  } catch (error) {\n    return res.status(500).json({ error: 'Internal Server Error' });\n  }\n});\n```",
+    "response_b": "```javascript\napp.post('/users', (req, res) => {\n  let user = req.body;\n  res.json(user);\n});\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a Python script to send an HTTP GET request to a REST API and parse JSON.",
+    "response_a": "```python\nimport requests\n\ndef fetch_user_data(url: str):\n    try:\n        response = requests.get(url, timeout=10)\n        response.raise_for_status()\n        data = response.json()\n        return data\n    except requests.exceptions.RequestException as e:\n        print(f\"HTTP Request failed: {e}\")\n        return None\n```",
+    "response_b": "```python\nimport requests\nres = requests.get('https://api.example.com/data')\nprint(res.json())\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a React hook to fetch data from an API on component mount.",
+    "response_a": "```jsx\nimport { useState, useEffect } from 'react';\n\nfunction useFetchData(url) {\n  const [data, setData] = useState(null);\n  const [loading, setLoading] = useState(true);\n  const [error, setError] = useState(null);\n\n  useEffect(() => {\n    let isMounted = true;\n    setLoading(true);\n    fetch(url)\n      .then((res) => {\n        if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);\n        return res.json();\n      })\n      .then((data) => {\n        if (isMounted) {\n          setData(data);\n          setError(null);\n        }\n      })\n      .catch((err) => {\n        if (isMounted) setError(err.message);\n      })\n      .finally(() => {\n        if (isMounted) setLoading(false);\n      });\n\n    return () => { isMounted = false; };\n  }, [url]);\n\n  return { data, loading, error };\n}\n```",
+    "response_b": "```jsx\nfunction useFetch(url) {\n  const [data, setData] = useState(null);\n  useEffect(() => {\n    fetch(url).then(r => r.json()).then(setData);\n  }, []);\n  return data;\n}\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a Python function to flatten a nested list of integers.",
+    "response_a": "```python\ndef flatten_list(nested):\n    \"\"\"Recursively flatten a deeply nested list.\"\"\"\n    flat = []\n    for item in nested:\n        if isinstance(item, list):\n            flat.extend(flatten_list(item))\n        else:\n            flat.append(item)\n    return flat\n\n# Example: flatten_list([1, [2, [3, 4], 5], 6]) -> [1, 2, 3, 4, 5, 6]\n```",
+    "response_b": "```python\ndef flatten(lst):\n    return [item for sublist in lst for item in sublist]\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a CSS rule for centering a div both horizontally and vertically.",
+    "response_a": "```css\n.container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 100vh;\n}\n\n/* Modern Grid Alternative */\n.grid-container {\n  display: grid;\n  place-items: center;\n  min-height: 100vh;\n}\n```",
+    "response_b": "```css\ndiv {\n  margin: auto;\n  text-align: center;\n}\n```"
+  },
+  {
+    "category": "code_generation",
+    "prompt": "Write a TypeScript interface for a User object with optional fields.",
+    "response_a": "```typescript\nexport interface User {\n  id: number;\n  username: string;\n  email: string;\n  role: 'admin' | 'annotator' | 'reviewer';\n  avatarUrl?: string;\n  bio?: string;\n  createdAt: Date;\n}\n```",
+    "response_b": "```typescript\ninterface User {\n  id: any;\n  name: string;\n  email?: string;\n}\n```"
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the key principles of Agile software development.",
+    "response_a": "Agile software development is centered around iterative progress, flexibility, and team collaboration. Key principles include: 1) Delivering working software frequently in short sprints. 2) Embracing changing requirements even late in development. 3) Fostering continuous customer collaboration over contract negotiation. 4) Prioritizing self-organizing teams and face-to-face communication.",
+    "response_b": "Agile principles mean breaking work into sprints, adapting to change quickly, working closely with customers, and building software in small iterative steps."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the plot of Shakespeare's 'Romeo and Juliet' in two sentences.",
+    "response_a": "In Verona, two teenagers from feuding noble families fall deeply in love and secretly marry. Tragic miscommunications and impulsive decisions lead to both taking their own lives, ultimately forcing their grieving families to reconcile.",
+    "response_b": "Romeo and Juliet are young lovers from enemy families in Verona. They die by suicide at the end because of a tragedy."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize how an electric vehicle motor works compared to an internal combustion engine.",
+    "response_a": "An electric vehicle (EV) motor converts electrical energy stored in a battery directly into mechanical rotation using magnetic fields, delivering instant torque with minimal moving parts. In contrast, an internal combustion engine relies on burning fossil fuels in cylinders to create pressure that drives pistons, requiring fuel pumps, transmissions, and exhaust systems.",
+    "response_b": "EV motors use battery power and magnets to turn wheels smoothly, while gas engines burn fuel in pistons with many moving gears."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the concept of machine learning in two bullet points.",
+    "response_a": "• Machine Learning is a branch of artificial intelligence where algorithms analyze data to learn patterns and make predictions without being explicitly programmed.\n• Models improve their accuracy automatically over time as they are trained on larger and richer datasets.",
+    "response_b": "• ML lets computers learn from data instead of hardcoded rules.\n• It makes predictions based on training data."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the main goals of the Paris Climate Agreement.",
+    "response_a": "The Paris Agreement is a legally binding international treaty aimed at limiting global warming to well below 2°C—preferably 1.5°C—above pre-industrial levels. To achieve this, participating nations submit climate action plans (NDCs) to reduce greenhouse gas emissions, foster climate resilience, and provide financial support to developing countries.",
+    "response_b": "The Paris Agreement aims to keep global temperature rise under 2 degrees and cut carbon emissions globally."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the role of mitochondria in human cells.",
+    "response_a": "Mitochondria are known as the 'powerhouses of the cell' because they produce ATP (adenosine triphosphate) through cellular respiration. They also regulate cellular metabolism, calcium signaling, and programmed cell death (apoptosis).",
+    "response_b": "Mitochondria produce energy (ATP) for cells to function properly."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the basic mechanism of inflation in economics.",
+    "response_a": "Inflation occurs when the overall price level of goods and services rises over time, diminishing purchasing power. It is primarily driven by demand-pull (consumer demand exceeding supply), cost-push (increased production costs), or an increase in the money supply by central banks.",
+    "response_b": "Inflation means prices go up because too much money is chasing too few goods in the economy."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the core message of Sun Tzu's 'The Art of War'.",
+    "response_a": "'The Art of War' emphasizes strategic intelligence, deception, and adaptability over brute force. Its core philosophy asserts that the supreme art of war is to subdue the enemy without fighting, through thorough preparation, knowing oneself and the adversary, and taking advantage of terrain and timing.",
+    "response_b": "The book teaches that victory comes from strategy, knowing your enemy, and avoiding unnecessary battle."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize how cloud computing benefits modern businesses.",
+    "response_a": "Cloud computing allows businesses to access computing resources (servers, storage, databases) on-demand over the internet. Key benefits include scalability, reduced capital expenditure on hardware, improved remote collaboration, automated security backups, and faster deployment cycles.",
+    "response_b": "Cloud computing saves money on physical servers and lets companies scale software online easily."
+  },
+  {
+    "category": "summarization",
+    "prompt": "Summarize the function of the immune system.",
+    "response_a": "The immune system is a complex network of cells, tissues, and organs that defends the body against harmful pathogens like bacteria, viruses, and parasites. It operates through innate fast defenses and adaptive memory responses to eliminate infections and maintain health.",
+    "response_b": "The immune system protects the body from germs and sickness by attacking invading viruses and bacteria."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "If all A are B, and all B are C, are all A guaranteed to be C? Explain.",
+    "response_a": "Yes, all A are guaranteed to be C. This is a classic valid categorical syllogism known as transitivity. If the set A is entirely contained within set B, and set B is entirely contained within set C, then by subset inclusion, set A must be entirely contained within set C.",
+    "response_b": "Yes, because A is part of B and B is part of C, so A must be in C."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+    "response_a": "The ball costs $0.05 (5 cents).\n\nExplanation:\nLet the ball cost $X.\nThen the bat costs $X + $1.00.\nTotal cost = Ball + Bat = X + (X + 1.00) = 1.10\n2X + 1.00 = 1.10\n2X = 0.10\nX = 0.05.\nSo the ball costs $0.05 and the bat costs $1.05.",
+    "response_b": "The ball costs 10 cents, and the bat costs 1 dollar."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
+    "response_a": "It would take 5 minutes.\n\nReasoning:\nIf 5 machines make 5 widgets in 5 minutes, it means 1 machine makes 1 widget in 5 minutes. Therefore, if you have 100 machines working simultaneously, all 100 machines will finish making their 100 individual widgets in 5 minutes.",
+    "response_b": "It will take 100 minutes for 100 machines to make 100 widgets."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "You have a 3-gallon jug and a 5-gallon jug. How can you measure exactly 4 gallons of water?",
+    "response_a": "Step 1: Fill the 5-gallon jug to the top.\nStep 2: Pour water from the 5-gallon jug into the 3-gallon jug until it is full. This leaves exactly 2 gallons in the 5-gallon jug.\nStep 3: Empty the 3-gallon jug.\nStep 4: Pour the 2 gallons from the 5-gallon jug into the 3-gallon jug.\nStep 5: Fill the 5-gallon jug to the top again.\nStep 6: Carefully pour water from the 5-gallon jug into the 3-gallon jug (which already holds 2 gallons) until full. Exactly 1 gallon is transferred, leaving exactly 4 gallons in the 5-gallon jug!",
+    "response_b": "Fill 5 gallon jug, pour into 3 gallon jug to leave 2 gallons. Empty 3 gallon jug, put 2 gallons in it, fill 5 gallon jug and top off the 3 gallon jug. Now 5 gallon jug has 4 gallons."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "Which weighs more: a pound of feathers or a pound of bricks?",
+    "response_a": "They weigh exactly the same! Both weigh one pound. While a pound of bricks is much denser and occupies far less volume than a pound of feathers, weight is identical.",
+    "response_b": "A pound of bricks weighs more because bricks are heavier than feathers."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "Sally has 4 brothers and each brother has 4 sisters. How many sisters does Sally have?",
+    "response_a": "Sally has 3 sisters (making 4 sisters total in the family).\n\nReasoning: Since each of the 4 brothers has 4 sisters, all the brothers share the exact same set of sisters. Sally herself is one of those 4 sisters, so she has 3 female siblings.",
+    "response_b": "Sally has 16 sisters because 4 times 4 equals 16."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "What comes next in the sequence: 2, 4, 8, 16, 32, ___?",
+    "response_a": "The next number is 64. The sequence follows a geometric progression where each term is multiplied by 2 (or powers of 2: 2^1, 2^2, 2^3, 2^4, 2^5, 2^6). 32 * 2 = 64.",
+    "response_b": "64, because you double the number each time."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "If a train leaves Station A at 60 mph heading East and another train leaves Station B at 80 mph heading West, and they are 280 miles apart, in how many hours will they meet?",
+    "response_a": "They will meet in 2 hours.\n\nCalculation:\nCombined closing speed = 60 mph + 80 mph = 140 mph.\nTime = Total Distance / Combined Speed = 280 miles / 140 mph = 2 hours.",
+    "response_b": "Distance is 280. Speed is 60+80=140. 280 divided by 140 is 2 hours."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "Suppose you are in a race and you overtake the person in 2nd place. What place are you in now?",
+    "response_a": "You are in 2nd place. By passing the person who was in 2nd place, you take their position, while they drop back to 3rd place.",
+    "response_b": "You are now in 1st place because you passed them."
+  },
+  {
+    "category": "reasoning",
+    "prompt": "True or False: If it rains, the grass gets wet. The grass is wet, therefore it rained.",
+    "response_a": "False. This is a logical fallacy known as 'affirming the consequent'. While rain makes the grass wet, the grass could be wet for other reasons, such as lawn sprinklers, morning dew, or spilled water.",
+    "response_b": "False, because someone could have turned on the garden hose."
+  }
+]
